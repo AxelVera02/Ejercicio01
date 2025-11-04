@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página 1 - Sobre mí</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #74b9ff, #a29bfe);
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      width: 100%;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      color: white;
+      padding: 25px 0;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+
+    section {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin: 25px;
+      width: 90%;
+      max-width: 800px;
+      animation: fadeIn 0.7s ease;
+    }
+
+    h2 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+    }
+
+    li {
+      background: #f1f5ff;
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 8px;
+      transition: transform 0.2s;
+    }
+
+    li:hover {
+      transform: scale(1.02);
+    }
+
+    .contacto a {
+      text-decoration: none;
+      color: #007bff;
+      font-weight: bold;
+      margin: 0 8px;
+      transition: color 0.3s;
+    }
+
+    .contacto a:hover {
+      color: #0056b3;
+    }
+
+    button {
+      background-color: white;
+      color: #007bff;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 20px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 40px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #007bff;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      color: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 10px 0 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Axel Vera y Aragón</h1>
+  </header>
+
+  <section>
+    <h2>Biografía</h2>
+    <p>Hola, soy Axel Vera y Aragón, un apasionado del desarrollo web y la tecnología. Me encanta aprender cosas nuevas, resolver problemas y crear proyectos que aporten valor a las personas. Disfruto trabajar en equipo y siempre busco mejorar mis habilidades técnicas y creativas.</p>
+  </section>
+
+  <section>
+    <h2>Habilidades</h2>
+    <ul>
+      <li>HTML, CSS y JavaScript</li>
+      <li>Desarrollo de sitios web responsivos</li>
+      <li>Diseño con herramientas como Figma o Canva</li>
+      <li>Trabajo en equipo y comunicación efectiva</li>
+      <li>Aprendizaje continuo y adaptabilidad</li>
+    </ul>
+  </section>
+
+  <section class="contacto">
+    <h2>Contacto</h2>
+    <p>Encuéntrame en mis redes sociales:</p>
+    <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/" target="_blank">GitHub</a>
+    <a href="https://twitter.com/" target="_blank">Twitter</a>
+    <a href="mailto:axelveraya@gmail.com">Correo</a>
+  </section>
+
+  <button onclick="window.location.href='index.html'">⬅ Volver a la Página Principal</button>
+
+  <footer>© 2025 Axel Vera y Aragón</footer>
+
+</body>
+</html>

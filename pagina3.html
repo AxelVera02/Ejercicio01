@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página 3 - Artículos</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #74b9ff, #a29bfe);
+      color: #333;
+    }
+
+    header {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      color: white;
+      padding: 25px 0;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    article {
+      background: white;
+      margin: 25px auto;
+      max-width: 700px;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      animation: fadeIn 0.7s ease;
+    }
+
+    h2 {
+      color: #007bff;
+    }
+
+    footer {
+      text-align: center;
+      color: white;
+      padding: 25px;
+    }
+
+    button {
+      background-color: white;
+      color: #007bff;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 20px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #007bff;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Blog de Tecnología y Creatividad</h1></header>
+
+  <article>
+    <h2>El futuro del desarrollo web</h2>
+    <p>Las tecnologías avanzan rápidamente. Frameworks modernos como React, Vue o Svelte están cambiando la forma de crear interfaces.</p>
+  </article>
+
+  <article>
+    <h2>Diseño minimalista: menos es más</h2>
+    <p>El diseño limpio mejora la experiencia del usuario y transmite profesionalismo.</p>
+  </article>
+
+  <article>
+    <h2>La importancia del aprendizaje continuo</h2>
+    <p>En el mundo digital, nunca dejamos de aprender. La actualización constante es clave para seguir siendo relevantes.</p>
+  </article>
+
+  <footer>
+    <p>Creado por Axel Vera y Aragón — Noviembre 2025</p>
+    <button onclick="window.location.href='index.html'">⬅ Volver</button>
+  </footer>
+</body>
+</html>

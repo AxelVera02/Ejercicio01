@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página 4 - Proyecto</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #74b9ff, #a29bfe);
+      margin: 0;
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      color: white;
+      padding: 25px 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    section {
+      max-width: 700px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: left;
+      animation: fadeIn 0.7s ease;
+    }
+
+    h2 {
+      color: #007bff;
+    }
+
+    footer {
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    button {
+      background-color: white;
+      color: #007bff;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 20px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #007bff;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Proyecto: Plataforma de Aprendizaje Web</h1></header>
+
+  <section>
+    <h2>Descripción del Proyecto</h2>
+    <p>Este proyecto busca ofrecer un entorno interactivo para aprender desarrollo web mediante ejemplos prácticos, videos y ejercicios.</p>
+
+    <h2>Tecnologías Utilizadas</h2>
+    <ul>
+      <li>HTML5 y CSS3</li>
+      <li>JavaScript y React</li>
+      <li>Node.js y Express</li>
+      <li>Base de datos MongoDB</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Autor: Axel Vera y Aragón | <a href="mailto:axelveraya@gmail.com" style="color:white;text-decoration:underline;">axelveraya@gmail.com</a></p>
+    <button onclick="window.location.href='index.html'">⬅ Volver</button>
+  </footer>
+</body>
+</html>
+
